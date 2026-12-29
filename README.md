@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🛰️ Satellite Mineral Prospector: İleri Seviye Uzaktan Algılama ve Jeolojik Keşif Platformu
 
 <div align="center">
